@@ -9,24 +9,30 @@
 
 <style>
 
-@keyframes ani1
+
+@keyframes rar1
 {
-10%{right:50px;}
-20%{right:50px;}
-30%{bottom:50px;}
-40%{bottom:50px;}
-50%{left:50px;}
-60%{left:50px;}
-70%{top:50px;}
-80%{top:50px;}
+10%{right:20px;}
+20%{right:20px;}
+30%{bottom:20px;}
+40%{bottom:20px;}
+50%{left:20px;}
+60%{left:20px;}
+70%{top:20px;}
+80%{top:20px;}
 }
 
 
-
+@keyframes rar2
+{
+from{left:0px}
+to{left:1000px;}
+}
 
 #logo
 {
-background:blue;
+margin-top:80px;
+background:lime;
 font-size:80px;
 //display:inline;
 width:250px;
@@ -36,20 +42,24 @@ border-radius:20px;
 box-shadow:10px 10px 10px gray;
 position:absolute;
 //left:-500px;
-animation:ani1 5s;
+animation:rar1 10 s;
 }
 
 
 #text
-//{
-//border:1px black solid;
+{
+position:absolute;
+//display:inline;
+border:1px black solid;
 border-radius:10px;
 box-shadow:5px 5px 5px;
-width:370px;
+width:400px;
 font-size:50px;
 color:brown;
 font-family:arial blue;
-
+margin:auto;
+//margin-top:400px;
+animation:rar2 10s alternate infinite;
 }
 
 </style>
@@ -63,19 +73,21 @@ font-family:arial blue;
 </div>
 
 
-<br>
-<br>
-
-<!--
+<h2>
 <div id="text">
 TATA PRODUCT
 </div>
--->
+</h2>
+
+
 </body>
 
 
+<br>
+<br>
 
-<footer></footer>
+<footer>
+</footer>
 
 
 </head>
